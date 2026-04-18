@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
+import BrandLogo from "@/components/BrandLogo";
 
 const tools = [
   { href: "/converters/md-to-word", label: "MD → Word", icon: "📝", desc: "Markdown to DOCX" },
@@ -18,7 +19,7 @@ export default function Home() {
       <Navbar />
       <section className="max-w-6xl mx-auto px-6 py-16 text-center">
         <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-4">
-          <span className="text-brand">Convert</span> Anything
+          <BrandLogo firstWord="file" secondWord="forge" size="lg" /> <span className="text-white">Anything</span>
         </h1>
         <p className="text-lg text-neutral-400 max-w-xl mx-auto mb-10">
           Free file converters and media downloaders. No signup. No limits.
@@ -35,7 +36,7 @@ export default function Home() {
         </div>
       </section>
       <footer className="border-t border-white/10 py-6 text-center text-xs text-neutral-500">
-        ConvertHub — Free & Open Source — Built by Mohamed Ajmal Ifthikar
+        <BrandLogo firstWord="file" secondWord="forge" size="sm" /> — Free & Open Source — Built by Mohamed Ajmal Ifthikar
       </footer>
     </div>
   );

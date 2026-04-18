@@ -1,6 +1,6 @@
 export const metadata = {
-  title: "ConvertHub — Free File Converters & Downloaders",
-  description: "Convert any file format. Download from social media. 100% free.",
+  title: "fileforge. — Free File Converters & Downloaders",
+  description: "Convert any file format. Download from social media. No signup. No limits. 100% free.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -1,4 +1,4 @@
-# ConvertHub — Project Plan
+# fileforge. — Project Plan
 
 ## Vision
 All-in-one file converter + media downloader suite. Free for community, monetized via Google AdSense.
