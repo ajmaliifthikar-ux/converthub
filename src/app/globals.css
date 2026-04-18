@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #0a0a0a;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+@layer utilities {
+  .animate-bounce-in {
+    animation: bounceIn 0.35s ease-out forwards;
+  }
+}
+
+@keyframes bounceIn {
+  0% { opacity: 0; transform: translate(-50%, 20px) scale(0.95); }
+  60% { opacity: 1; transform: translate(-50%, -4px) scale(1.02); }
+  100% { opacity: 1; transform: translate(-50%, 0) scale(1); }
+}
